@@ -1,0 +1,34 @@
+
+**************                             **************
+******  Convergent Design - CD3dLUTConverter v  1.3  ******
+**************                             **************
+****  Sun Mar 08 03:32:58 EDT 2026
+Source (including subfolders): L:\Luts\redone\xenxi_redoneMonitoringLuts\xenxi__REDWideGamut-REDLog3G10_Rec.709-Gamma2.4\_RWG-RL3G10_R709-G2.4_AAP1-Acct_33
+Destination:                   L:\Luts\redone\xenxi_redoneMonitoringLuts\xenxi__REDWideGamut-REDLog3G10_Rec.709-Gamma2.4\_RWG-RL3G10_R709-G2.4_AAP1-Acct_33/}CD_LUTS{
+****
+
+SOURCE: L:\Luts\redone\xenxi_redoneMonitoringLuts\xenxi__REDWideGamut-REDLog3G10_Rec.709-Gamma2.4\_RWG-RL3G10_R709-G2.4_AAP1-Acct_33\
+
+ Ok	R175_RWG-RL3G10_R709-G2.4_AAP1-Acct_33.cube	 - Successful, .cube's Last modified date: 08-Mar-2026 03:36:55
+						 LUT Project Name - <blank>, Notes/Title - R175_RWG-RL3G10_R709-G2.4_AAP1-Acct_33
+
+ Ok	R050_RWG-RL3G10_R709-G2.4_AAP1-Acct_33.cube	 - Successful, .cube's Last modified date: 08-Mar-2026 03:36:54
+						 LUT Project Name - <blank>, Notes/Title - R050_RWG-RL3G10_R709-G2.4_AAP1-Acct_33
+
+ Ok	R125_RWG-RL3G10_R709-G2.4_AAP1-Acct_33.cube	 - Successful, .cube's Last modified date: 08-Mar-2026 03:36:54
+						 LUT Project Name - <blank>, Notes/Title - R125_RWG-RL3G10_R709-G2.4_AAP1-Acct_33
+
+ Ok	R150_RWG-RL3G10_R709-G2.4_AAP1-Acct_33.cube	 - Successful, .cube's Last modified date: 08-Mar-2026 03:36:55
+						 LUT Project Name - <blank>, Notes/Title - R150_RWG-RL3G10_R709-G2.4_AAP1-Acct_33
+
+ Ok	N000_RWG-RL3G10_R709-G2.4_AAP1-Acct_33.cube	 - Successful, .cube's Last modified date: 08-Mar-2026 03:36:54
+						 LUT Project Name - <blank>, Notes/Title - N000_RWG-RL3G10_R709-G2.4_AAP1-Acct_33
+
+ Ok	R200_RWG-RL3G10_R709-G2.4_AAP1-Acct_33.cube	 - Successful, .cube's Last modified date: 08-Mar-2026 03:36:55
+						 LUT Project Name - <blank>, Notes/Title - R200_RWG-RL3G10_R709-G2.4_AAP1-Acct_33
+
+ Ok	R100_RWG-RL3G10_R709-G2.4_AAP1-Acct_33.cube	 - Successful, .cube's Last modified date: 08-Mar-2026 03:36:54
+						 LUT Project Name - <blank>, Notes/Title - R100_RWG-RL3G10_R709-G2.4_AAP1-Acct_33
+
+Successfully converted: 7,  Failed: 0
+****
